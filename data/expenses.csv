@@ -1,0 +1,29 @@
+expense_id,empno,deptno,category,amount,currency,expense_date,payment_method,status,description
+EXP-1001,7369,20,Office Supplies,145.50,USD,2026-01-12,Corporate Card,APPROVED,Lab notebooks and research stationery
+EXP-1002,7499,30,Client Travel,820.00,USD,2026-01-18,Corporate Card,APPROVED,Flight to Chicago regional sales summit
+EXP-1003,7521,30,Client Entertainment,310.75,USD,2026-01-22,Reimbursement,APPROVED,Enterprise prospect dinner meeting
+EXP-1004,7566,20,Cloud Infrastructure,1240.00,USD,2026-02-03,Invoice,APPROVED,AWS EC2 research cluster compute hours
+EXP-1005,7654,30,Client Travel,675.20,USD,2026-02-09,Corporate Card,APPROVED,Hotel stay for Midwest partner conference
+EXP-1006,7698,30,Marketing & Events,1850.00,USD,2026-02-14,Invoice,APPROVED,Q1 regional sales booth sponsorship
+EXP-1007,7782,10,Software Licenses,960.00,USD,2026-02-19,Corporate Card,APPROVED,Annual accounting audit software renewal
+EXP-1008,7788,20,Hardware & Equipment,1499.99,USD,2026-03-01,Corporate Card,APPROVED,High-memory analytics workstation upgrade
+EXP-1009,7839,10,Executive Travel,2450.00,USD,2026-03-08,Corporate Card,APPROVED,Board strategy summit flights and lodging
+EXP-1010,7844,30,Client Travel,430.00,USD,2026-03-15,Reimbursement,PENDING,Regional client onsite demo travel
+EXP-1011,7876,20,Training & Conferences,590.00,USD,2026-03-21,Corporate Card,APPROVED,Apache NiFi & Big Data ETL workshop
+EXP-1012,7900,30,Office Supplies,95.40,USD,2026-04-02,Reimbursement,APPROVED,Sales presentation binders and prints
+EXP-1013,7902,20,Cloud Infrastructure,1120.50,USD,2026-04-10,Invoice,APPROVED,Hadoop & Hive benchmarking VM cluster
+EXP-1014,7934,10,Training & Conferences,420.00,USD,2026-04-17,Corporate Card,APPROVED,Financial compliance seminar registration
+EXP-1015,7499,30,Client Entertainment,265.00,USD,2026-05-04,Corporate Card,APPROVED,Quarterly customer renewal lunch
+EXP-1016,7566,20,Software Licenses,780.00,USD,2026-05-12,Invoice,APPROVED,Data modeling & visualization suite
+EXP-1017,7698,30,Client Travel,915.80,USD,2026-05-19,Corporate Card,APPROVED,Multi-city client acquisition tour
+EXP-1018,7788,20,Training & Conferences,890.00,USD,2026-06-03,Corporate Card,APPROVED,Big Data Analytics Summit pass
+EXP-1019,7839,10,Client Entertainment,640.00,USD,2026-06-11,Corporate Card,APPROVED,Executive investor relations dinner
+EXP-1020,7654,30,Marketing & Events,540.00,USD,2026-06-20,Reimbursement,PENDING,Promotional brochures and trade giveaways
+EXP-1021,7902,20,Hardware & Equipment,845.00,USD,2026-07-07,Corporate Card,APPROVED,NVMe storage array for local ETL staging
+EXP-1022,7782,10,Office Supplies,180.25,USD,2026-07-15,Reimbursement,APPROVED,Archival ledger supplies and binders
+EXP-1023,7521,30,Client Travel,520.00,USD,2026-08-02,Corporate Card,APPROVED,East Coast client onboarding visit
+EXP-1024,7844,30,Software Licenses,350.00,USD,2026-08-14,Corporate Card,APPROVED,CRM pipeline automation add-on
+EXP-1025,7369,20,Training & Conferences,295.00,USD,2026-09-01,Reimbursement,APPROVED,SQL & HiveQL fundamentals certification
+EXP-1026,7934,10,Software Licenses,410.00,USD,2026-09-18,Invoice,APPROVED,Tax reporting compliance plugin
+EXP-1027,7698,30,Client Entertainment,490.00,USD,2026-10-05,Corporate Card,APPROVED,Q3 top-accounts appreciation dinner
+EXP-1028,7839,10,Executive Travel,1780.00,USD,2026-10-22,Corporate Card,APPROVED,Annual stakeholder conference New York

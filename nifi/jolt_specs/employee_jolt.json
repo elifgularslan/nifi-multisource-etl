@@ -1,0 +1,23 @@
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "empno": "empno",
+      "ename": "ename",
+      "job": "job",
+      "mgr": "mgr",
+      "hiredate": "hiredate",
+      "sal": "sal",
+      "comm": "comm",
+      "deptno": "deptno",
+      "img": "img"
+    }
+  },
+  {
+    "operation": "default",
+    "spec": {
+      "comm": 0.0,
+      "source_node": "EC2-2:MySQL:3306"
+    }
+  }
+]

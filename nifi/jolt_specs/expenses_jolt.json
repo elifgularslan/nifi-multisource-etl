@@ -1,0 +1,24 @@
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "expense_id": "expense_id",
+      "empno": "empno",
+      "deptno": "deptno",
+      "category": "category",
+      "amount": "amount_usd",
+      "currency": "currency",
+      "expense_date": "expense_date",
+      "payment_method": "payment_method",
+      "status": "status",
+      "description": "description"
+    }
+  },
+  {
+    "operation": "default",
+    "spec": {
+      "currency": "USD",
+      "source_node": "EC2-1:MongoDB:27017"
+    }
+  }
+]
